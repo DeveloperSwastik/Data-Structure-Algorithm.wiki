@@ -1,17 +1,16 @@
 # Time and Space Complexity
 
 ## Table of Contents
+
 1. [Time Complexity](#time-complexity)
    - [Definition](#definition)
    - [Notation](#notation)
    - [Types](#types)
-   - [Example](#example)
-   
+   - [Example](#example)   
 2. [Space Complexity](#space-complexity)
    - [Definition](#definition-1)
    - [Notation](#notation-1)
-   - [Example](#example-1)
-   
+   - [Example](#example-1)   
 3. [Considerations](#considerations)
    - [Trade-offs](#trade-offs)
    - [Optimizations](#optimizations)
