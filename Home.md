@@ -7,11 +7,12 @@
     - [🚀 Clone the Repository](#clone-the-repository)
     - [🛠️ Setting Up](#setting-up)
 3. [Algorithms](#algorithms)
+4. [Algorithms](#algorithms)
     - [🔄 Sorting](#sorting)
     - [🔍 Searching](#searching)
     - [🌐 Graph Algorithms](#graph-algorithms)
-4. [Contributing](#contributing)
-5. [License](#license)
+5. [Contributing](#contributing)
+6. [License](#license)
 
 ---
 
@@ -35,7 +36,17 @@ git clone https://github.com/DeveloperSwastik/Data-Structure-Algorithm.git
 
 Dive into the repository and unveil the organized treasure trove. Each data structure and algorithm has its own playground filled with implementation gems and enlightening documentation.
 
-## Algorithms
+## [Data Structure]()
+
+## [Algorithms]()
+- [Array]()
+- [Linked Lists]()
+- [Stack]()
+- [Queues]()
+- [Trees]()
+- [Graph]()
+- [Hashing]()
+- [Heap]()
 
 ### 🔄 [Sorting](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Sorting)
 

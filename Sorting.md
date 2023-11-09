@@ -1,4 +1,4 @@
-# Sorting
+# Sorting & Sorting Algorithms
 
 ## Table of Contents
 
@@ -37,7 +37,7 @@ Various sorting algorithms exist, each with its own advantages and disadvantages
 ## Sorting in Real Life
 Think of sorting as arranging books on a shelf. It's much easier to find a specific book when they are organized by author, title, or genre.
 
-## Time and Space Complexity
+## [Time and Space Complexity](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Time-and-Space-Complexity)
 - **Time Complexity:** Indicates how the sorting time grows concerning the size of the input data. It is often expressed using Big O notation.
 - **Space Complexity:** Refers to the amount of additional memory a sorting algorithm needs relative to the size of the input data.
 
