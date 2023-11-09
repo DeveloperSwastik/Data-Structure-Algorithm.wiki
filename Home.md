@@ -37,7 +37,7 @@ Dive into the repository and unveil the organized treasure trove. Each data stru
 
 ## Algorithms
 
-### 🔄 Sorting
+### 🔄 [Sorting](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Sorting)
 
 - [Bubble Sort]()
 - [Insertion Sort]()
