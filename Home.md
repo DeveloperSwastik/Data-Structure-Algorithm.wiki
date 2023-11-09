@@ -6,7 +6,15 @@
 2. [Getting Started](#getting-started)
     - [🚀 Clone the Repository](#clone-the-repository)
     - [🛠️ Setting Up](#setting-up)
-3. [Algorithms](#algorithms)
+3. [Data Structure](#data-structure)
+    - [📅 Array](#📅-array)
+    - [🔗 Linked Lists](#🔗-linked-lists)
+    - [📚 Stack](#📚-stack)
+    - [🚶‍♂️ Queues](#🚶‍♂️-queues)
+    - [🌳 Trees](#🌳-trees)
+    - [🌐 Graph](#🌐-graph)
+    - [🔑 Hashing](#🔑-hashing)
+    - [📊 Heap](#📊-heap)
 4. [Algorithms](#algorithms)
     - [🔄 Sorting](#sorting)
     - [🔍 Searching](#searching)
@@ -38,15 +46,24 @@ Dive into the repository and unveil the organized treasure trove. Each data stru
 
 ## [Data Structure]()
 
+### [📅 Array]()
+
+### [🔗 Linked Lists]()
+
+### [📚 Stack]()
+
+### [🚶‍♂️ Queues]()
+
+### [🌳 Trees]()
+
+### [🌐 Graph]()
+
+### [🔑 Hashing]()
+
+### [📊 Heap]()
+
+
 ## [Algorithms]()
-- [Array]()
-- [Linked Lists]()
-- [Stack]()
-- [Queues]()
-- [Trees]()
-- [Graph]()
-- [Hashing]()
-- [Heap]()
 
 ### 🔄 [Sorting](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Sorting)
 
