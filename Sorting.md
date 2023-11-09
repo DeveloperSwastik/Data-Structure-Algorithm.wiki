@@ -57,39 +57,38 @@ Sorting is a foundational concept in computer science. Many other algorithms and
 
 ### Internal Sorting VS External Sorting
 
-| **Aspect**                | **Internal Sorting**                                          | **External Sorting**                                       |
-|---------------------------|---------------------------------------------------------------|------------------------------------------------------------|
-| **Definition**            | Sorting of data in RAM.                                       | Sorting of data too large for RAM, using external storage.  |
-| **Data Size**             | Small datasets fitting entirely in RAM.                       | Large datasets exceeding RAM capacity.                      |
-| **Memory Usage**          | Entire dataset is loaded into RAM.                            | Data is read and written in blocks, with partial loading.  |
-| **Performance**           | Generally faster due to quick RAM access.                     | Optimized for slower external storage access.              |
-| **Use Cases**             | Small to moderately-sized datasets in RAM.                    | Large datasets requiring external storage.                 |
+| **Aspect**                | **Internal Sorting**                                          | **External Sorting**                                      |
+|---------------------------|---------------------------------------------------------------|-----------------------------------------------------------|
+| **Definition**            | Sorting of data in RAM.                                       | Sorting of data too large for RAM, using external storage.|
+| **Data Size**             | Small datasets fitting entirely in RAM.                       | Large datasets exceeding RAM capacity.                    |
+| **Memory Usage**          | Entire dataset is loaded into RAM.                            | Data is read and written in blocks, with partial loading. |
+| **Performance**           | Generally faster due to quick RAM access.                     | Optimized for slower external storage access.             |
+| **Use Cases**             | Small to moderately-sized datasets in RAM.                    | Large datasets requiring external storage.                |
 | **Primary Storage**       | RAM                                                           | External storage devices (e.g., hard drives, SSDs)        |
 | **Data Movement**         | Data movement within RAM.                                     | Reading/writing data to external storage (I/O operations) |
-| **Examples**              | Quick Sort, Merge Sort, Heap Sort, Insertion Sort, Bubble Sort| External Merge Sort, Polyphase Merge Sort, ...              |
+| **Examples**              | Quick Sort, Merge Sort, Heap Sort, Insertion Sort, Bubble Sort| External Merge Sort, Polyphase Merge Sort, ...            |
 
 ### Stable Sorting VS Unstable Sorting
 
-| **Aspect**          | **Stable Sorting**                                | **Unstable Sorting**                               |
-|---------------------|---------------------------------------------------|----------------------------------------------------|
-| **Definition**      | Preserves the relative order of equal elements.   | Does not guarantee the relative order of equals.   |
-| **Applications**    | Beneficial in scenarios where the original order of equal elements holds significance.  | Suitable when the original order is not important. |
-| **Stability in**    | Sorting algorithms like Merge Sort, Insertion Sort| Sorting algorithms like Quick Sort, Heap Sort,     |
-| **Common Sorting**  | Bubble Sort, and Tim Sort are often stable.       | Selection Sort are often unstable.                 |
-| **Use Cases**       | Useful when maintaining input order is critical,  | When the original order of equal elements is not   |
-|                     | such as sorting a list of names or records.       | a concern, and efficiency is a higher priority.    |
-| **Example**         | If A comes before B and both have the same key,   | If A comes before B and both have the same key,    |
-|                     | they will remain in that order after sorting.     | their order after sorting might change.            |
+| **Aspect**          | **Stable Sorting**                                                                          | **Unstable Sorting**                                                                               |
+|---------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| **Definition**      | Preserves the relative order of equal elements.                                             | Does not guarantee the relative order of equals.                                                   |
+| **Applications**    | Beneficial in scenarios where the original order of equal elements holds significance.      | Suitable when the original order is not important.                                                 |
+| **Stability in**    | Sorting algorithms like Merge Sort, Insertion Sort                                          | Sorting algorithms like Quick Sort, Heap Sort,                                                     |
+| **Common Sorting**  | Bubble Sort, and Tim Sort are often stable.                                                 | Selection Sort are often unstable.                                                                 |
+| **Use Cases**       | Useful when maintaining input order is critical, such as sorting a list of names or records.| When the original order of equal elements is not  a concern, and efficiency is a higher priority.  |
+| **Example**         | If A comes before B and both have the same key,                                             | If A comes before B and both have the same key,                                                    |
+|                     | they will remain in that order after sorting.                                               | their order after sorting might change.                                                            |
 
 ### Online Sorting VS. Offline Sorting
 
-| **Aspect**          | **Online Sorting**                                | **Offline Sorting**                                |
-|---------------------|---------------------------------------------------|----------------------------------------------------|
-| **Definition**      | Adapts dynamically to continuously incoming data. | Operates on the entire dataset from the beginning. |
-| **Data Arrival**    | Handles incoming data on-the-fly.                 | Requires all data to be available upfront.         |
-| **Adjustment**      | Can dynamically adjust to changes in the dataset. | Processing is based on the full dataset.           |
-| **Efficiency**      | May be less efficient than offline sorting due to constant adjustments and partial sorting. | Generally more efficient as the entire dataset is considered during the sorting process. |
-| **Use Cases**       | Suitable for scenarios where data is continuously arriving and needs to be sorted in real-time. | Ideal for scenarios with a complete dataset at the start, and efficiency is a priority.|
-| **Applications**    | Stream processing, real-time analytics, and continuously changing datasets. | Batch processing, traditional sorting scenarios.   |
-| **Examples**        | External Sort-Merge, Online Quick Sort.           | Merge Sort, Quick Sort, Bubble Sort, etc.          |
+| **Aspect**          | **Online Sorting**                                                                              | **Offline Sorting**                                                                      |
+|---------------------|-------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| **Definition**      | Adapts dynamically to continuously incoming data.                                               | Operates on the entire dataset from the beginning.                                       |
+| **Data Arrival**    | Handles incoming data on-the-fly.                                                               | Requires all data to be available upfront.                                               |
+| **Adjustment**      | Can dynamically adjust to changes in the dataset.                                               | Processing is based on the full dataset.                                                 |
+| **Efficiency**      | May be less efficient than offline sorting due to constant adjustments and partial sorting.     | Generally more efficient as the entire dataset is considered during the sorting process. |
+| **Use Cases**       | Suitable for scenarios where data is continuously arriving and needs to be sorted in real-time. | Ideal for scenarios with a complete dataset at the start, and efficiency is a priority.  |
+| **Applications**    | Stream processing, real-time analytics, and continuously changing datasets.                     | Batch processing, traditional sorting scenarios.                                         |
+| **Examples**        | External Sort-Merge, Online Quick Sort.                                                         | Merge Sort, Quick Sort, Bubble Sort, etc.                                                |
 
