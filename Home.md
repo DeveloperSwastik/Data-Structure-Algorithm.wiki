@@ -22,8 +22,6 @@
 5. [Contributing](#contributing)
 6. [License](#license)
 
----
-
 ## Introduction
 
 🎉 Welcome to the Data Structures and Algorithms playground! This vibrant repository is not just a collection of code; it's an interactive journey through the fascinating world of algorithms and data structures.
@@ -46,7 +44,7 @@ Dive into the repository and unveil the organized treasure trove. Each data stru
 
 ## Data Structure
 
-Data structures are organized formats for storing and manipulating data efficiently. They provide systematic ways to organize, access, and manage information, optimizing various computational operations. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki#data-structures).
+Data structures are organized formats for storing and manipulating data efficiently. They provide systematic ways to organize, access, and manage information, optimizing various computational operations. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/data-structures).
 
 ### 📅 Array
 A linear data structure that stores elements in contiguous memory locations, allowing efficient random access through index positions.
@@ -74,7 +72,7 @@ A specialized tree-based data structure satisfying the heap property, where each
 
 ## Algorithms
 
-Algorithms are step-by-step procedures or sets of instructions designed to solve specific problems or perform tasks. They guide computers in efficiently processing and manipulating data, forming the foundation for various computational operations. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki#algorithms).
+Algorithms are step-by-step procedures or sets of instructions designed to solve specific problems or perform tasks. They guide computers in efficiently processing and manipulating data, forming the foundation for various computational operations. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/algorithms).
 
 ### 🔄 Sorting
 Sorting is the process of arranging elements in a specific order, typically ascending or descending, to facilitate efficient search, retrieval, and comparison operations in a dataset. It involves comparing and rearranging elements based on their values or keys. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Sorting).
