@@ -1,12 +1,17 @@
-# Algorithms: A Comprehensive Overview
+# Algorithms:
 
 ## Table of Contents
-1. [Key Concepts](#key-concepts)
-2. [Components of an Algorithm](#components-of-an-algorithm)
-3. [Examples of Algorithms](#examples-of-algorithms)
-4. [Algorithmic Paradigms](#algorithmic-paradigms)
-5. [Real-world Analogy](#real-world-analogy)
-6. [Conclusion](#conclusion)
+1. [Definition](#definition)
+2. [Key Concepts](#key-concepts)
+3. [Components of an Algorithm](#components-of-an-algorithm)
+4. [Examples of Algorithms](#examples-of-algorithms)
+5. [Algorithmic Paradigms](#algorithmic-paradigms)
+6. [Real-world Analogy](#real-world-analogy)
+7. [Conclusion](#conclusion)
+
+## Definition
+
+Algorithms are step-by-step procedures or sets of instructions designed to solve specific problems or perform tasks. They guide computers in efficiently processing and manipulating data, forming the foundation for various computational operations.
 
 ## Key Concepts
 
