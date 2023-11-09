@@ -1,5 +1,23 @@
 # Sorting
 
+## Table of Contents
+
+01. [Definition](#definition)
+02. [Key Concepts](#key-concepts)
+03. [Common Sorting Algorithms](#common-sorting-algorithms)
+04. [Applications](#applications)
+05. [Sorting in Real Life](#sorting-in-real-life)
+06. [Time and Space Complexity](#time-and-space-complexity)
+07. [Optimizations](#optimizations)
+08. [Selection of Sorting Algorithm](#selection-of-sorting-algorithm)
+09. [Trade-offs](#trade-offs)
+10. [Sorting as a Foundation](#sorting-as-a-foundation)
+11. [Characteristics of Sorting](#characteristics-of-sorting)
+    - [Internal Sorting VS External Sorting](#internal-sorting-vs-external-sorting)
+    - [Stable Sorting VS Unstable Sorting](#stable-sorting-vs-unstable-sorting)
+    - [Online Sorting VS. Offline Sorting](#online-sorting-vs-offline-sorting)
+12. [Types of Sorting]()
+
 ## Definition
 Sorting is a process of arranging elements systematically, typically in ascending or descending order, based on certain criteria. It brings order to a collection of items, making it easier to search, retrieve, and analyze the data.
 
@@ -35,7 +53,7 @@ Different sorting algorithms have trade-offs between time complexity, space comp
 ## Sorting as a Foundation
 Sorting is a foundational concept in computer science. Many other algorithms and operations build upon the sorted order of data.
 
-## Types of Sorting
+## Characteristics of Sorting
 
 ### Internal Sorting VS External Sorting
 
