@@ -4,13 +4,13 @@
 
 1. [Introduction](#introduction)
 2. [Getting Started](#getting-started)
-    - [🚀 Clone the Repository](#-clone-the-repository)
-    - [🛠️ Setting Up](#-setting-up)
+    - [Clone the Repository](#clone-the-repository)
+    - [Setting Up](#setting-up)
 3. [Data Structure](#data-structure)
     - [Array](#array)
     - [Linked Lists](#linked-lists)
     - [Stack](#stack)
-    - [🚶Queues](#queues)
+    - [Queues](#queues)
     - [Trees](#trees)
     - [Graph](#graph)
     - [Hashing](#hashing)
@@ -168,28 +168,20 @@ Here are some common graph algorithms:
 
 - Depth-First Search (DFS)
    - Traverses a graph or tree by exploring as far as possible along each branch before backtracking. Used for connectivity analysis and topological sorting.
-
 - Breadth-First Search (BFS)
    - Explores a graph or tree level by level, visiting all neighbors of a node before moving on to the next level. Useful for finding the shortest path in an unweighted graph.
-
 - Dijkstra's Algorithm
    - Finds the shortest path between two nodes in a weighted graph. It uses a priority queue to select the node with the smallest tentative distance at each step.
-
 - Bellman-Ford Algorithm
    - Finds the shortest paths from a source node to all other nodes in a weighted graph, even with negative edge weights. Handles graphs with negative cycles.
-
 - Kruskal's Algorithm
    - Finds the minimum spanning tree of a connected, undirected graph. It does this by repeatedly adding the smallest edge that doesn't form a cycle.
-
 - Prim's Algorithm
    - Also finds the minimum spanning tree but starts from an arbitrary node and grows the tree by adding the smallest edge connecting a vertex in the tree to a vertex outside the tree.
-
 - Floyd-Warshall Algorithm
    - Computes the shortest paths between all pairs of vertices in a weighted graph. Suitable for dense graphs but less efficient than Dijkstra's for sparse graphs.
-
 - Topological Sorting
    - Arranges the vertices of a directed acyclic graph (DAG) in a linear order such that for every directed edge (u, v), vertex u comes before v in the ordering. Used in scheduling and task dependencies.
-
 - Strongly Connected Components (SCC)
    - Identifies groups of vertices in a directed graph where every vertex is reachable from every other vertex within the group.
 
