@@ -123,7 +123,7 @@ Algorithms are step-by-step procedures or sets of instructions designed to solve
 Sorting is the process of arranging elements in a specific order, typically ascending or descending, to facilitate efficient search, retrieval, and comparison operations in a dataset. It involves comparing and rearranging elements based on their values or keys. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Sorting).
 
 - Bubble Sort
-    - A simple sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order.
+    - A simple sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Bubble-Sort)
 - Insertion Sort
     - Builds the final sorted array one item at a time. It is much less efficient on large lists than more advanced algorithms such as quicksort, heap sort, or merge sort.
 - Selection Sort

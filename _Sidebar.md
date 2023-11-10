@@ -2,7 +2,7 @@
 - [Data Structures](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/data-structures)
 - [Algorithms](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/algorithms)
   - [Sorting](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Sorting)
-    - [Bubble Sort](#bubble-sort)
+    - [Bubble Sort](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Bubble-Sort)
   - [Searching](#searching)
 - [Time and Space Complexity](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Time-and-Space-Complexity)
 - [Contributing](#contributing)
