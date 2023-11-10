@@ -4,23 +4,22 @@
 
 1. [Introduction](#introduction)
 2. [Getting Started](#getting-started)
-    - [🚀 Clone the Repository](#clone-the-repository)
-    - [🛠️ Setting Up](#setting-up)
+    - [🚀 Clone the Repository](#-clone-the-repository)
+    - [🛠️ Setting Up](#-setting-up)
 3. [Data Structure](#data-structure)
-    - [📅 Array](#📅-array)
-    - [🔗 Linked Lists](#🔗-linked-lists)
-    - [📚 Stack](#📚-stack)
-    - [🚶‍♂️ Queues](#🚶‍♂️-queues)
-    - [🌳 Trees](#🌳-trees)
-    - [🌐 Graph](#🌐-graph)
-    - [🔑 Hashing](#🔑-hashing)
-    - [📊 Heap](#📊-heap)
+    - [Array](#array)
+    - [Linked Lists](#linked-lists)
+    - [Stack](#stack)
+    - [🚶Queues](#queues)
+    - [Trees](#trees)
+    - [Graph](#graph)
+    - [Hashing](#hashing)
+    - [Heap](#heap)
 4. [Algorithms](#algorithms)
-    - [🔄 Sorting](#🔄-sorting)
-    - [🔍 Searching](#🔍-searching)
-    - [🌐 Graph Algorithms](#🌐-graph-algorithms)
-5. [Contributing](#contributing)
-6. [License](#license)
+    - [Sorting](#sorting)
+    - [Searching](#searching)
+    - [Graph Algorithms](#graph-algorithms)
+5. [License](#license)
 
 ## Introduction
 
@@ -30,7 +29,7 @@ Whether you're a coding enthusiast, a student, or a seasoned developer, prepare 
 
 ## Getting Started
 
-### 🚀 Clone the Repository
+### Clone the Repository
 
 Get your hands on the magic by cloning this repository:
 
@@ -38,7 +37,7 @@ Get your hands on the magic by cloning this repository:
 git clone https://github.com/DeveloperSwastik/Data-Structure-Algorithm.git
 ```
 
-### 🛠️ Setting Up
+### Setting Up
 
 Dive into the repository and unveil the organized treasure trove. Each data structure and algorithm has its own playground filled with implementation gems and enlightening documentation.
 
@@ -46,35 +45,81 @@ Dive into the repository and unveil the organized treasure trove. Each data stru
 
 Data structures are organized formats for storing and manipulating data efficiently. They provide systematic ways to organize, access, and manage information, optimizing various computational operations. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/data-structures).
 
-### 📅 Array
+### Array
 A linear data structure that stores elements in contiguous memory locations, allowing efficient random access through index positions.
 
-### 🔗 Linked Lists
+- One-dimensional array
+    - Represents a list of elements stored in a linear sequence. Elements can be accessed by their index position.
+- Multi-dimensional array
+    - Organizes elements in multiple rows and columns, forming a grid-like structure. Commonly used for matrices and tables.
+
+### Linked Lists
 A linear data structure where elements (nodes) are linked together through pointers, enabling dynamic memory allocation and efficient insertion/deletion operations.
 
-### 📚 Stack
+- Singly linked list
+    - Each element (node) points to the next node in the sequence, forming a unidirectional chain.
+- Doubly linked list
+    - Nodes have pointers to both the next and previous nodes, allowing for easier traversal in both directions.
+- Circular linked list
+    - The last node points back to the first node, creating a circular structure.
+
+### Stack
 A Last In, First Out (LIFO) data structure where elements are added and removed from the same end (top), commonly used for function call management and expression evaluation.
 
-### 🚶‍♂️ Queues
+- Array-based stack
+    - Implements a stack using a fixed-size array, with a pointer indicating the top of the stack.
+- Linked stack
+    - Utilizes a linked list to implement a stack, where each node points to the one below it.
+
+### Queues
 A First In, First Out (FIFO) data structure where elements are added at one end (rear) and removed from the other end (front), suitable for task scheduling and breadth-first search.
 
-### 🌳 Trees
+- Linear queue
+    - Elements are stored in a straight line, with two pointers indicating the front and rear of the queue.
+- Circular queue
+    - Utilizes a circular array or linked list, providing efficient use of space and avoiding unnecessary shifting.
+
+### Trees
 A hierarchical data structure with nodes connected by edges, having a root node at the top. Common types include binary trees, binary search trees, and balanced trees.
 
-### 🌐 Graph
+- Binary tree
+    - Each node has at most two children, a left child and a right child.
+- Binary search tree
+    - Maintains the property that elements in the left subtree are smaller, and elements in the right subtree are larger than the current node.
+- AVL tree
+    - A self-balancing binary search tree, ensuring that the height difference between the left and right subtrees is at most 1.
+
+### Graph
 A collection of nodes (vertices) connected by edges, representing relationships. Graphs can be directed or undirected and have applications in network design and social network analysis.
 
-### 🔑 Hashing
+- Directed graph
+    - Edges have a specific direction, indicating a one-way connection between nodes.
+- Undirected graph
+    - Edges have no direction, representing bidirectional relationships between nodes.
+- Weighted graph
+    - Assigns a weight to each edge, representing the cost or distance between connected nodes.
+
+### Hashing
 A technique that uses a hash function to map keys to locations in a data structure, allowing quick retrieval of elements based on keys. Commonly used in dictionaries, caches, and databases.
 
-### 📊 Heap
+- Open addressing
+    - Handles collisions by finding the next available slot in the hash table, ensuring each element has a unique position.
+- Separate chaining
+    - Manages collisions by using linked lists at each hash table position, allowing multiple elements to coexist at the same slot.
+
+### Heap
 A specialized tree-based data structure satisfying the heap property, where each node is greater than or equal to (max heap) or less than or equal to (min heap) its children. Often used in priority queues and heap sort.
 
+- Min heap
+    - The value of each node is less than or equal to its children, ensuring the smallest element is at the root.
+- Max heap
+    - The value of each node is greater than or equal to its children, placing the largest element at the root.
+    
 ## Algorithms
 
 Algorithms are step-by-step procedures or sets of instructions designed to solve specific problems or perform tasks. They guide computers in efficiently processing and manipulating data, forming the foundation for various computational operations. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/algorithms).
 
-### 🔄 Sorting
+### Sorting
 Sorting is the process of arranging elements in a specific order, typically ascending or descending, to facilitate efficient search, retrieval, and comparison operations in a dataset. It involves comparing and rearranging elements based on their values or keys. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Sorting).
 
 - Bubble Sort
@@ -90,7 +135,7 @@ Sorting is the process of arranging elements in a specific order, typically asce
 - Radix Sort
     - A non-comparative sorting algorithm that works by distributing elements into buckets according to their individual digits. It can be used for integers or strings of characters.
 
-### 🔍 Searching
+### Searching
 
 Searching is the process of locating a specific element within a dataset. It involves systematically examining the dataset to determine whether the desired element is present and, if so, identifying its location or indicating its absence.
 
@@ -115,7 +160,7 @@ Here are some common searching algorithms:
 - Ternary Search
    - Divides the search interval into three parts and determines which part the desired element is in.
 
-### 🌐 Graph Algorithms
+### Graph Algorithms
 
 Graph Algorithms are techniques for solving problems and analyzing structures represented as graphs. These algorithms deal with various operations on graphs, including traversal, path finding, and connectivity analysis. They play a crucial role in solving real-world problems involving relationships and connections, such as network design, routing, and social network analysis.
 
@@ -147,10 +192,6 @@ Here are some common graph algorithms:
 
 - Strongly Connected Components (SCC)
    - Identifies groups of vertices in a directed graph where every vertex is reachable from every other vertex within the group.
-
-## Contributing
-
-Excited to add your magic to this playground? 🌟 Check out our [contribution guidelines](/CONTRIBUTING.md) for the keys to the castle.
 
 ## License
 

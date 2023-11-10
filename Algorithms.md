@@ -1,4 +1,4 @@
-# Algorithms:
+# Algorithms
 
 ## Table of Contents
 1. [Definition](#definition)
