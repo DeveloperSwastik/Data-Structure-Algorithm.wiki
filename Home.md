@@ -125,7 +125,7 @@ Sorting is the process of arranging elements in a specific order, typically asce
 - Bubble Sort
     - A simple sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Bubble-Sort)
 - Insertion Sort
-    - Builds the final sorted array one item at a time. It is much less efficient on large lists than more advanced algorithms such as quicksort, heap sort, or merge sort.
+    - Builds the final sorted array one item at a time. It is much less efficient on large lists than more advanced algorithms such as quicksort, heap sort, or merge sort. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Insertion-Sort)
 - Selection Sort
     - Sorts an array by repeatedly finding the minimum element from the unsorted part of the array and putting it at the beginning.
 - Merge Sort
