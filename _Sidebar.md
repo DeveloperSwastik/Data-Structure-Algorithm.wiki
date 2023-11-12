@@ -4,6 +4,7 @@
   - [Sorting](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Sorting)
     - [Bubble Sort](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Bubble-Sort)
     - [Insertion Sort](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Insertion-Sort)
+    - [Selection Sort](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Selection-Sort)
   - [Searching](#searching)
 - [Time and Space Complexity](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Time-and-Space-Complexity)
 - [Contributing](#contributing)

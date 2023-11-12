@@ -127,7 +127,7 @@ Sorting is the process of arranging elements in a specific order, typically asce
 - Insertion Sort
     - Builds the final sorted array one item at a time. It is much less efficient on large lists than more advanced algorithms such as quicksort, heap sort, or merge sort. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Insertion-Sort)
 - Selection Sort
-    - Sorts an array by repeatedly finding the minimum element from the unsorted part of the array and putting it at the beginning.
+    - Sorts an array by repeatedly finding the minimum element from the unsorted part of the array and putting it at the beginning. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Selection-Sort)
 - Merge Sort
     - A divide-and-conquer algorithm that divides the unsorted list into n sub lists, each containing one element, and then repeatedly merges sub lists to produce new sorted sub lists until there is only one sub list remaining.
 - Quick Sort
