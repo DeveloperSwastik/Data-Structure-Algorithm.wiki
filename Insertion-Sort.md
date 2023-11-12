@@ -1,6 +1,6 @@
 # Insertion Sort
 
-**Insertion Sort** is a simple sorting algorithm that builds the final sorted array one element at a time. It is much less efficient on large lists than more advanced algorithms such as quicksort, heapsort, or merge sort.
+**Insertion Sort** is a simple sorting algorithm that builds the final sorted array one element at a time. It is much less efficient on large lists than more advanced algorithms such as quicksort, heap sort, or merge sort.
 
 ## Algorithm
 
@@ -15,16 +15,16 @@
 ```
    Insertion-Sort(A, N)
 1. for j <--- 2 to N
-2.    key <--- A[ j ]
-3.    i =  j - 1
-4.    while ( i > 0 ) and ( A[ i ] > key )
-6.       A[ i + 1 ] <--- A [ i ]
-7.       i = i + 1
-8.    A[ i + 1 ] <--- key
+2.     key <--- A[ j ]
+3.     i =  j - 1
+4.     while ( i > 0 ) and ( A[ i ] > key )
+6.        A[ i + 1 ] <--- A [ i ]
+7.        i = i + 1
+8.     A[ i + 1 ] <--- key
 9. Stop
 ```
 
-## Working of Insertion Sort
+## Working 
 
 **Insertion Sort** is a straightforward sorting algorithm that builds the final sorted array one element at a time. Let's explore how it works:
 
@@ -100,6 +100,7 @@ void insertion_sort(int A[], int N)
     }
 }
 ```
+
 ## Visualization
 
 Consider an example:

@@ -16,9 +16,9 @@
 ```
    Bubble-Sort(A, N)
 1. for i <--- 1 to N-1
-2.    for j <--- i to N-1
-3.        if A[ j ] > A[ j + 1 ]
-4.            exchange A[ j ] <---> A [ j + 1 ]
+2.     for j <--- i to N-1
+3.         if A[ j ] > A[ j + 1 ]
+4.             exchange A[ j ] <---> A [ j + 1 ]
 5. Stop
 ```
 
