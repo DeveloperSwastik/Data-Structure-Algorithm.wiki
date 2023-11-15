@@ -129,9 +129,9 @@ Sorting is the process of arranging elements in a specific order, typically asce
 - Selection Sort
     - Sorts an array by repeatedly finding the minimum element from the unsorted part of the array and putting it at the beginning. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Selection-Sort)
 - Merge Sort
-    - A divide-and-conquer algorithm that divides the unsorted list into n sub lists, each containing one element, and then repeatedly merges sub lists to produce new sorted sub lists until there is only one sub list remaining. For more details [Click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Merge-Sort)
+    - A divide-and-conquer algorithm that divides the unsorted list into n sub lists, each containing one element, and then repeatedly merges sub lists to produce new sorted sub lists until there is only one sub list remaining. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Merge-Sort)
 - Quick Sort
-    -  Another divide-and-conquer algorithm that picks an element as a pivot and partitions the array around the pivot, placing elements smaller than the pivot on the left and elements greater on the right.
+    -  Another divide-and-conquer algorithm that picks an element as a pivot and partitions the array around the pivot, placing elements smaller than the pivot on the left and elements greater on the right. For more details [click here](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Quick-Sort)
 - Radix Sort
     - A non-comparative sorting algorithm that works by distributing elements into buckets according to their individual digits. It can be used for integers or strings of characters.
 

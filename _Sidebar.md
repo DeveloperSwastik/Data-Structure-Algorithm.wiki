@@ -6,6 +6,7 @@
     - [Insertion Sort](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Insertion-Sort)
     - [Selection Sort](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Selection-Sort)
     - [Merge Sort](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Merge-Sort)
+    - [Quick Sort](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Quick-Sort)
   - [Searching](#searching)
 - [Time and Space Complexity](https://github.com/DeveloperSwastik/Data-Structure-Algorithm/wiki/Time-and-Space-Complexity)
 - [Contributing](#contributing)
