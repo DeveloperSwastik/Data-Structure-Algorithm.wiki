@@ -16,6 +16,7 @@
 3.     Merge-Sort(A, P, Q)
 4.     Merge-Sort(A, Q + 1, R)
 5.     Merge(A, P, Q, R)
+6. Stop
 
    Merge(A, P, Q, R)
 1. n1 <--- Q - P + 1
@@ -62,11 +63,13 @@ void input_array(int A[], int N)
 {
     int i;
 
-    printf("Enter the values for sorting :-\n");
+    printf("\nSorted array is : {");
     for (i = 1; i <= N; i++)
     {
-        printf("Value %d :", i);
-        scanf("%d", &A[i]);
+        if (i != N)
+            printf("%d, ", A[i]);
+        else
+            printf("%d}", A[i]);
     }
 }
 
