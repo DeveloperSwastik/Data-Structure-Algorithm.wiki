@@ -63,13 +63,11 @@ void input_array(int A[], int N)
 {
     int i;
 
-    printf("\nSorted array is : {");
+    printf("Enter the values for sorting :-\n");
     for (i = 1; i <= N; i++)
     {
-        if (i != N)
-            printf("%d, ", A[i]);
-        else
-            printf("%d}", A[i]);
+        printf("Value %d :", i);
+        scanf("%d", &A[i]);
     }
 }
 
